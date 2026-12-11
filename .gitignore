@@ -1,0 +1,52 @@
+# uv / Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# Packaging files
+*.egg-info/
+build/
+dist/
+
+# Testing and analysis cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Large MD trajectory files and results
+data/
+distance_results
+*.xtc
+*.trr
+*.dcd
+*.nc
+*.edr
+*.cpt
+
+# Optional generated figures
+figures/*.png
+figures/*.jpg
+figures/*.tif
+figures/*.eps
